@@ -1,4 +1,4 @@
-track id,track name,track number,track popularity,explicit,artist name,artist popularity,artist followers,artist genres,album id,album name,album release date,album total tracks,album type,track duration min,album total tracks
+trackid,trackname,tracknumber,trackpopularity,explicit,artistname,artistpopularity,artistfollowers,artistgenres,albumid,albumname,albumreleasedate,albumtotaltrack,albumtype,trackduration min,albumtotaltracks
 3EJS5LyekDim1Tf5rBFmZl,Trippy Mane (ft. Project Pat),4,0,TRUE,Diplo,77,2812821,moombahton,5QRFnGnBeMGePBKF2xTz5z,"d00mscrvll, Vol. 1",2025-10-31,9,album,1.55,
 1oQW6G2ZiwMuHqlPpP27DB,OMG!,1,0,TRUE,Yelawolf,64,2363438,"country hip hop, southern hip hop",4SUmmwnv0xTjRcLdjczGg2,OMG!,2025-10-31,1,single,3.07,
 7mdkjzoIYlf1rx9EtBpGmU,Hard 2 Find,1,4,TRUE,Riff Raff,48,193302,N/A,3E3zEAL8gUYWaLYB9L7gbp,Hard 2 Find,2025-10-31,1,single,2.55,
@@ -297,4 +297,5 @@ track id,track name,track number,track popularity,explicit,artist name,artist po
 0ILLfGp9z1pukpjifsfkxx,Running Cold,1,53,FALSE,Besomorph,58,146944,slap house,2M5ycBg9s7P7EsRvjo92K1,Running Cold,2025-08-22,1,single,3.01,
 79FhzZ45MijTqx3oKsNE1H,Suckerpunch,16,31,FALSE,Unlike Pluto,57,398681,N/A,4EeqIKMCBghfKdAXVgsQBt,Kiss Collapse,2025-08-22,17,album,3.08,
 23QgcrlHAz4f48jrcc0gVS,Trance,2,37,FALSE,Unlike Pluto,57,398681,N/A,4EeqIKMCBghfKdAXVgsQBt,Kiss Collapse,2025-08-22,17,album,3.12,
+
 3t6vhRYuIpX4zlHCTC2h1d,under the mat,10,71,FALSE,sombr,85,2789144,N/A,7mvXPtV4jvA1hp5Wx2FAJA,I Barely Know Her,2025-08-22,10,album,4.74,
